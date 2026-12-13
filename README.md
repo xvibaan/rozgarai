@@ -1,4 +1,4 @@
-# HostEarn — Self-Earning Bot (Paper Mode)
+# RozgarAI — Self-Earning Bot (Paper Mode)
 
 **Honest status:** experimental starter by ViBAAN. Real earning is **not proven yet (₹0 proven)**. Run in paper mode only. Do not give it real money, real keys, or a real wallet until the safety issues are fixed and you have tested it yourself. No income is guaranteed.
 
