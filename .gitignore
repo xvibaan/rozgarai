@@ -1,0 +1,8 @@
+.env
+state/
+!state/.gitkeep
+node_modules/
+digests/
+deliveries/
+requests/
+*.log

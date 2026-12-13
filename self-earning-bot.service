@@ -1,0 +1,19 @@
+[Unit]
+Description=Self-earning autonomous bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=bot
+WorkingDirectory=/home/bot/self-earning-bot
+ExecStart=/usr/bin/node src/index.js --serve
+Restart=always
+RestartSec=10
+MemoryMax=700M
+Environment=NODE_ENV=production
+# Swap: add 1 GB swap on the VPS (sudo fallocate -l 1G /swapfile ...)
+# so the agent OOM-kills itself cleanly instead of taking down SSH.
+
+[Install]
+WantedBy=multi-user.target
