@@ -1,6 +1,15 @@
+# Secrets — never commit real env files, keys or wallet material
 .env
-state/
+.env.*
+!.env.example
+*.key
+*.pem
+wallet.json
+
+# Runtime state (keep only the placeholder)
+state/*
 !state/.gitkeep
+
 node_modules/
 digests/
 deliveries/
